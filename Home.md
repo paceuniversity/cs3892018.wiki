@@ -15,19 +15,19 @@
 
 ## Slack team
 
-[cs3892017](https://cs3892017.slack.com/messages)
+[cs3892018](https://cs3892018.slack.com/messages)
 
 ## Teams
 
-[Team 1 - Tourism](https://github.com/paceuniversity/CS3892017team1/wiki)
+[Team 1 - ???](https://github.com/paceuniversity/CS3892018team1/wiki)
 
-[Team 2 - Game about history](https://github.com/paceuniversity/CS3892017team2/wiki)
+[Team 2 - ???](https://github.com/paceuniversity/CS3892018team2/wiki)
 
-[Team 3 - Cooking](https://github.com/paceuniversity/CS3892017team3/wiki)
+[Team 3 - ???](https://github.com/paceuniversity/CS3892018team3/wiki)
 
-[Team 4 - Electrical vehicles](https://github.com/paceuniversity/CS3892017teamZACS/wiki)
+[Team 4 - ???](https://github.com/paceuniversity/CS3892018team4/wiki)
 
-[Team 5 - Umbrella movement game](https://github.com/paceuniversity/CS3892017team5/wiki)
+[Team 5 - ???](https://github.com/paceuniversity/CS3892018team5/wiki)
 
 ## Process
 
@@ -39,7 +39,6 @@
 * waffle.io
 * Slack
 * Android 
-* iOS
 * Camstudio
 
 ## Templates
@@ -57,6 +56,7 @@
 
 ## Projects of previous years
 
+* [2017](https://github.com/paceuniversity/cs3892017/wiki)
 * [2016](https://github.com/paceuniversity/cs3892016/wiki)
 * [2015](https://github.com/paceuniversity/cs3892015/wiki)
 * [2014](https://github.com/paceuniversity/gsd2014/wiki)
