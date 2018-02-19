@@ -10,10 +10,8 @@
 
 * [Confucius Institute at Pace University - Facebook](https://www.facebook.com/PaceCI/)
 
-## The Chinese mobile market
-
 ## Calendar
-[Calendar]( https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
+[Calendar]( https://calendar.google.com/calendar?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Slack team
 
