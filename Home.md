@@ -6,8 +6,6 @@
 
 ## Pace University Confucius Institute
 
-* Joseph Tse-Hei LEE, Lida V. Nedilsky, and Siu-Keung Cheung (eds.). [CHINA’S RISE TO POWER: CONCEPTIONS OF DIFFERENT GOVERNANCE](http://eds.a.ebscohost.com.rlib.pace.edu/eds/detail/detail?vid=1&sid=ec3fe5a0-749e-416a-b23d-42686c4fc1b9%40sessionmgr4006&hid=4210&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=PUC.b2442618&db=cat01787a) (New York: Palgrave, 2012).
-
 * [Confucius Institute at Pace University - Web](http://www.pace.edu/dyson/centers/confucius-institute)
 
 * [Confucius Institute at Pace University - Facebook](https://www.facebook.com/PaceCI/)
