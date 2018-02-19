@@ -2,7 +2,7 @@
 
 ## Topic
 
-* Mobile apps about China
+* Mobile apps about / for China and the Chinese population
 
 ## Pace University Confucius Institute
 
