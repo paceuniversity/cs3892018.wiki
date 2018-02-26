@@ -21,15 +21,17 @@
 
 ## Teams
 
-[Team 1 - ???](https://github.com/paceuniversity/CS3892018team1/wiki)
+[Team 1 - Steepr](https://github.com/paceuniversity/CS3892018team1/wiki)
 
-[Team 2 - ???](https://github.com/paceuniversity/CS3892018team2/wiki)
+[Team 2 - Chinatown tour](https://github.com/paceuniversity/CS3892018team2/wiki)
 
-[Team 3 - ???](https://github.com/paceuniversity/CS3892018team3/wiki)
+[Team 3 -Tranquilitea](https://github.com/paceuniversity/CS3892018team3/wiki)
 
-[Team 4 - ???](https://github.com/paceuniversity/CS3892018team4/wiki)
+[Team 4 - Yusan Weave](https://github.com/paceuniversity/CS3892018team4/wiki)
 
-[Team 5 - ???](https://github.com/paceuniversity/CS3892018team5/wiki)
+[Team 5 - Chinese Fortunate](https://github.com/paceuniversity/CS3892018team5/wiki)
+
+[Team 6 - The People Map](https://github.com/paceuniversity/CS3892018team6/wiki)
 
 ## Process
 
