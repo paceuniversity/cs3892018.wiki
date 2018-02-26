@@ -1,6 +1,6 @@
 ## **Wiki of the project for CS 389 Spring 2018**
 
-
+![logo](http://csis.pace.edu/~scharff/cs3892018/chinalogo.png)
 
 ## Topic
 
