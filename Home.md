@@ -13,7 +13,7 @@
 * [Confucius Institute at Pace University - Facebook](https://www.facebook.com/PaceCI/)
 
 ## Calendar
-[Calendar]( https://calendar.google.com/calendar?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+[Calendar]( https://calendar.google.com/calendar?cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Slack team
 
