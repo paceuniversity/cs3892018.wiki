@@ -50,13 +50,14 @@
 * [Idea proposal ](http://csis.pace.edu/~scharff/gsd2016/ideaproposal2017.doc)
 * [Wiki content](http://csis.pace.edu/~scharff/gsd2016/WikiTemplate2017.docx)
 * [Wiki skeleton](https://github.com/paceuniversity/cs3892017/wiki/Team-Wiki-Skeleton)
-* [Backlog template/sample](https://docs.google.com/spreadsheets/d/1MyKivK6PZ1WnFGbhxCuuVY6fNfTHdzvYbMDZMuMH5GY/edit?usp=sharing)
+* [Backlog template/sample](http://csis.pace.edu/~scharff/cs3892018/architecture2018.docx)
+* [Architecture](https://docs.google.com/spreadsheets/d/1MyKivK6PZ1WnFGbhxCuuVY6fNfTHdzvYbMDZMuMH5GY/edit?usp=sharing)
 * [Sprint planning](http://csis.pace.edu/~scharff/gsd2016/SprintPlanning2016.docx)
 * [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
 * [Demo & retrospective template](http://csis.pace.edu/~scharff/gsd2016/Demo%20and%20Retrospective%20Template2016.docx)
 * [GitHub organization](http://csis.pace.edu/~scharff/gsd2016/GitHubOrganization2016.docx)
-* [Presentation outline and Poster](http://csis.pace.edu/~scharff/cs3892017/presentationoutline2107.docx)
-* [Reflection on the software process](http://csis.pace.edu/~scharff/cs3892017/softwarereflection2017.docx)
+* [Presentation outline and Poster](http://csis.pace.edu/~scharff/cs3892018/presentationoutline2108.docx)
+* [Reflection on the software process](http://csis.pace.edu/~scharff/cs3892018/softwarereflection2018.docx)
 
 ## Projects of previous years
 
